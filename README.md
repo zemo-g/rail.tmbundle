@@ -1,8 +1,8 @@
 # rail.tmbundle
 
-TextMate / Sublime Text grammar for the [Rail programming language](https://github.com/zemo-g/rail).
+TextMate / Sublime Text grammar for the [Rail programming language](https://github.com/Ledatic-Empire/rail).
 
-Rail is a self-hosting programming language. Its compiler is written in Rail, compiles itself to a ~640KB ARM64 binary, and produces byte-identical output (fixed point). Zero C dependencies.
+Rail is a self-hosting programming language. Its compiler is written in Rail and compiles itself to a byte-identical copy (a fixed point).
 
 ## Syntax highlights
 
